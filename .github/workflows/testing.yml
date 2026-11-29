@@ -1,0 +1,24 @@
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "choose the environment"
+        required: true
+        default: "stagging"
+        type: choice
+        options:
+          - stagging
+          - production
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: testing
+        run: echo " print testing"
+  
+
+        
+        
+         
+      
