@@ -12,3 +12,10 @@ jobs:
      steps:
         - name: print a welcome message
           run: echo "welcome and hi"
+
+        - name: checout Repo
+          uses: actions/checkout@v7
+
+        - name: list the files
+          run: ls -la
+
